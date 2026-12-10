@@ -1,0 +1,27 @@
+
+# Python virtual environment
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local database credentials
+config/config.yaml
+
+# Log files
+logs/*.log
+
+# Generated data files
+data/raw/
+data/processed/*
+data/rejected/*
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
